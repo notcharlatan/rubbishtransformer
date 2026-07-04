@@ -58,7 +58,7 @@ def init_encoder_weights(config: EncoderConfig) -> EncoderWeights:
     rng = np.random.default_rng(config.seed)
 
     def normal(shape: tuple[int, ...], scale: float = 0.02) -> np.ndarray:
-        return rng.normal(loc=0.0, scale=scale, size=shape).astype(np.float32)
+        return rng.normal(loc=0.0, scale=scale, size=shape).astype(np.float32) #正态分布均值loc=0，标准差=scale
 
     layers = []
     for _ in range(config.num_layers):
