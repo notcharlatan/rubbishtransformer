@@ -110,6 +110,7 @@ class EmbeddingSentenceEncoder:
         probs = sigmoid(logits)
         accuracy = float(np.mean((probs >= 0.5) == (labels >= 0.5)))
 
+
         batch_size = max(1, labels.shape[0])
         dlogits = (probs - labels) / batch_size
         dcosine = dlogits[:, None] * self.config.logit_scale

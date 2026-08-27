@@ -1,5 +1,16 @@
 page/
 resume/
+test/
 *.png
 *.docx
 *.pyc
+mutagen_area/
+remote_experiment/
+*.pptx
+*.ps1
+*.jsonl
+trusted_knowledge_preview/
+yv/
+template_preview/
+preserved_advancement_preview/
+__pycache__/

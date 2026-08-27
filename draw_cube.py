@@ -9,7 +9,7 @@
 用法：
     python draw_cube.py              # 默认 4 4 24 32
     python draw_cube.py 4 4 24 32    # 长 面 高 宽 -> 4 个立方体
-    python.exe draw_cube.py 4 24 32    # 只给 3 个 -> 单个立方体（旧方案）
+    python.exe draw_cube.py 4 24 32    # 只给 3 个 -> 单个立方体
 
 特点：
 - 每个维度按 1 为单位划分网格。
